@@ -17,12 +17,16 @@ Disciplina que ofrece técnicas y métodos para desarrollar y mantener programas
 1. **Manifiesto ágil**: Definición
 1. **Producción basada en procesos**: Definición
 1. **Factores de producción**: Definición
+1. **Desarrollo continuo**: Definición
+1. **Desarrollo incremental**: Definición
+1. **Scrum**: Definición
+1. **Control de versiones**: Definición
 
 ----
 
 # Diagrama conceptual
 
-> Utiliza alguna heramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
+> Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
 
 ----
 
