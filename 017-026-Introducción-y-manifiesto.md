@@ -15,8 +15,11 @@ Disciplina que ofrece técnicas y métodos para desarrollar y mantener programas
 1. **SWEBOK**: Definición
 1. **Gestión de proyectos predictiva**: Definición
 1. **Manifiesto ágil**: Definición
-1. **Producción basada en procesos**: Definición
-1. **Factores de producción**: Definición
+Principios sobre los que se basan los métodos alternativos en cuatro postulados
+1. **Producción basada en procesos**: 
+Aquella producción que posibilita la realización de un análisis para el perfeccionamiento de las actividades y el mejoramiento de la competitividad
+1. **Factores de producción**: 
+Son los elementos que intervienen en el resultado del proyecto
 1. **Desarrollo continuo**: Definición
 1. **Desarrollo incremental**: Definición
 1. **Scrum**: Definición
