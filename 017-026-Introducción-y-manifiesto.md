@@ -16,7 +16,7 @@ Los esfuerzos desarrollaron 3 áreas de conocimiento:
 1. Gestión predictiva de proyectos: es una disciplina formal de gestión, basada en la planificación, ejecución y seguimiento a través de procesos sistemáticos y repetibles. Objetivos son:
    * Ejecutar en tiempo planificado o Sin desbordar el presupuesto estimado
    * Satisfacer cliente
-   * Producción basada en procesos: la calidad del resultado depende de la calidad de sus procesos. Tiene cuatro beneficios:
+1. Producción basada en procesos: la calidad del resultado depende de la calidad de sus procesos. Tiene cuatro beneficios:
      * Repetibilidad de resultados
      * Escalabilidad
      * Mejora continua
@@ -73,7 +73,7 @@ Son los elementos que intervienen en el resultado del proyecto
 1. **Desarrollo continuo**: Definición
 1. **Desarrollo incremental**: Definición
 1. **Scrum**:
-Scrum es un modelo general de gestión de entornos de producción basados en rutinas, entornos más relevante es el conocimiento tácito de las personas, que el explícito contenido en los procesos y tecnología. La característica de flexibilidad es adaptar los procedimientos a la empresa, y no al contrario. 
+Modelo general de gestión de entornos de producción basados en rutinas, entornos más relevante es el conocimiento tácito de las personas, que el explícito contenido en los procesos y tecnología. La característica de flexibilidad es adaptar los procedimientos a la empresa, y no al contrario. 
 1. **Control de versiones**: Definición
 
 ----
