@@ -69,7 +69,7 @@ Disciplina que ofrece técnicas y métodos para desarrollar y mantener programas
 
 1. **SWEBOK**: Definición
 1. **Gestión de proyectos predictiva**: Definición
-1. **Manifiesto ágil**: Definición
+1. **Manifiesto ágil**:
 Principios sobre los que se basan los métodos alternativos en cuatro postulados
 1. **Producción basada en procesos**: 
 Aquella producción que posibilita la realización de un análisis para el perfeccionamiento de las actividades y el mejoramiento de la competitividad
