@@ -47,6 +47,7 @@ Implantar agilidad en la empresa tiene más implicaciones que implantar agilidad
 1. Personas: no es un factor único, sino dos: trabajo y conocimiento. 
  
 **Mapa desde el escenario visto desde Scrum Manager**
+
 Criterios son:
 * Modelos y Prácticas. Primeros dicen QUE se debe hacer y los segundos COMO se debe hacer.
 * Conocimiento explícito (Procesos) y otros con conocimiento tácito (Rutinas)
