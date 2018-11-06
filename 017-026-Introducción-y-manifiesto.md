@@ -5,8 +5,13 @@
 ----
 
 # Glosario de términos
-1. **Crisis del software**: Definición
-1. **Ingeniería de software**: Definición
+1. **Crisis del software**:
+Se conoce como crisis del software a los problemas que experimentaba el software, como los errores en la planificación o en la estimación del coste, la productividad, la calidad... 
+En la primera conferencia elaborada por la OTAN se habló por primera vez de estos problemas, y para darlos solución se creó una nueva rama de ingeniería, la ingeniería de software.
+
+1. **Ingeniería de software**:
+Disciplina que ofrece técnicas y métodos para desarrollar y mantener programas informáticos de calidad. Se encarga de toda la gestión del proyecto para que éste pueda desarrollarse en un tiempo previsto con un presupuesto determinado.
+
 1. **SWEBOK**: Definición
 1. **Gestión de proyectos predictiva**: Definición
 1. **Manifiesto ágil**: Definición
