@@ -1,6 +1,60 @@
 # Resumen de contenidos
 
-> Resumen - No superar 300 palabras
+**El origen: la crisis del software**
+
+El desarrollo de software es una actividad compleja y reciente, que ha generado su conocimiento en un periodo muy breve, comparada con otras actividades. En la actualidad son cuatro los factores que imprimen un ritmo acelerado en la industria del hardware: 
+1.  Incremento capacidad de operación 
+1.  Miniaturización 
+1.  Reducción de costes hardware 
+1.  Avance de comunicaciones entre sistemas 
+Estas líneas de avance han extendido el ámbito de aplicación hardware, y aumentado la complejidad de los sistemas que integra. Ordenadores están presentes en todos los ámbitos. 
+ 
+**La tesis: Ingeniería, gestión predictiva  procesos** 
+
+Los esfuerzos desarrollaron 3 áreas de conocimiento:
+1. Ingeniería software: disciplina que permite aplicar un enfoque sistemático, disciplinado y cuantificable al desarrollo y mantenimiento del software. 
+1. Gestión predictiva de proyectos: es una disciplina formal de gestión, basada en la planificación, ejecución y seguimiento a través de procesos sistemáticos y repetibles. Objetivos son:
+   * Ejecutar en tiempo planificado o Sin desbordar el presupuesto estimado
+   * Satisfacer cliente
+   * Producción basada en procesos: la calidad del resultado depende de la calidad de sus procesos. Tiene cuatro beneficios:
+     * Repetibilidad de resultados
+     * Escalabilidad
+     * Mejora continua
+     * Un know-how propio 
+ 
+**La Antítesis: Agilidad**
+
+Manifiesto Ágil: es poner al descubierto mejores métodos para desarrollar software, haciéndolo y ayudando a otros a que lo hagan. Se valora:
+* Individuos y su interacción, por encima de procesos y herramientas
+* Software que funciona, por encima de documentación
+* La colaboración con el cliente, por encima de la negociación
+* Respuesta al cambio, por encima del seguimiento de plan 
+ 
+**Conocimiento en evolución continua**
+
+Scrum Manager no es un modelo basado en procesos, o en agilidad. Hace síntesis aprendiendo tanto de los aciertos como de los errores de ambos; es posible gracias al conocimiento aportado, y se une para avanzar el conocimiento que mejora nuestro trabajo. 
+
+**La empresa como sistema**
+
+Implantar agilidad en la empresa tiene más implicaciones que implantar agilidad en el departamento de programación. Para Scrum, las áreas de la organización que deben gestionarse son polarizadas en 3 grupos:
+* Management
+* Proyecto
+* Producto 
+ 
+**Personas, procesos y tecnología**
+
+1. Procesos: no todos los procesos son la misma cosa. En algunos las personas ayudan al “proceso” y en otros son los “procesos” los que ayudan a las personas. La principal diferencia es el tipo de conocimiento con el que trabajan.
+1. Personas: no es un factor único, sino dos: trabajo y conocimiento. 
+ 
+**Mapa desde el escenario visto desde Scrum Manager**
+Criterios son:
+* Modelos y Prácticas. Primeros dicen QUE se debe hacer y los segundos COMO se debe hacer.
+* Conocimiento explícito (Procesos) y otros con conocimiento tácito (Rutinas)
+
+**Scrum Manager: agilidad flexible y sistemática**
+
+Scrum es un modelo general de gestión de entornos de producción basados en rutinas, entornos más relevante es el conocimiento tácito de las personas, que el explícito contenido en los procesos y tecnología. La característica de flexibilidad es adaptar los procedimientos a la empresa, y no al contrario. 
+
 
 ----
 
