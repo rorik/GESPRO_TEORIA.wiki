@@ -52,11 +52,6 @@ Criterios son:
 * Modelos y Prácticas. Primeros dicen QUE se debe hacer y los segundos COMO se debe hacer.
 * Conocimiento explícito (Procesos) y otros con conocimiento tácito (Rutinas)
 
-**Scrum Manager: agilidad flexible y sistemática**
-
-Scrum es un modelo general de gestión de entornos de producción basados en rutinas, entornos más relevante es el conocimiento tácito de las personas, que el explícito contenido en los procesos y tecnología. La característica de flexibilidad es adaptar los procedimientos a la empresa, y no al contrario. 
-
-
 ----
 
 # Glosario de términos
@@ -77,7 +72,8 @@ Aquella producción que posibilita la realización de un análisis para el perfe
 Son los elementos que intervienen en el resultado del proyecto
 1. **Desarrollo continuo**: Definición
 1. **Desarrollo incremental**: Definición
-1. **Scrum**: Definición
+1. **Scrum**:
+Scrum es un modelo general de gestión de entornos de producción basados en rutinas, entornos más relevante es el conocimiento tácito de las personas, que el explícito contenido en los procesos y tecnología. La característica de flexibilidad es adaptar los procedimientos a la empresa, y no al contrario. 
 1. **Control de versiones**: Definición
 
 ----
