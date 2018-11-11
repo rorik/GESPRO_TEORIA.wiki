@@ -1,6 +1,9 @@
 Somos el equipo de trabajo E de la Universidad de Burgos del Grado de Ingeniería Informática
 
-** añadir foto del grupo **
+<p align="center">
+<img src="https://i.imgur.com/6B5W0Lo.png" alt="Imagen del equipo" width="70%"/>
+</p>
+
 * Adrían Pineda Miñón - [@apm1005](https://github.com/apm1005)
 * Jose Antonio Cerrata - [@jcc1002](https://github.com/jcc1002)
 * Eloy Tomé Calix - [@etc1001](https://github.com/etc1001)
