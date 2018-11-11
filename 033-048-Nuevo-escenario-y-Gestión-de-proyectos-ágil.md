@@ -64,7 +64,7 @@ Las características “ambientales” en las empresas que desarrollan los nuevo
 
 # Diagrama conceptual
 
-> Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
+![Diagrama conceptual](https://raw.githubusercontent.com/rorik/GESPRO_TEORIA/master/assets/img/diagram-033-048.svg)
 
 ----
 
