@@ -78,8 +78,17 @@ Las características “ambientales” en las empresas que desarrollan los nuevo
 
 # Preguntas de comprensión
 
-**Pregunta 1:**
+**Pregunta 1: ¿Cuáles son las cuatro principales características de la gestión predictiva?**
+El gestionar la ejecución para cumplir la estimación inicial, el trabajo desarrollado en fases, la división del trabajo y el desarrollo basado en procesos.
 
-**Pregunta 2:**
+**Pregunta 2: ¿Sobre que concepto se formula la gestión ágil?**
+Sobre la adaptación.
 
-> Añade 1 a 5 preguntas de texto abierto
+**Pregunta 3: ¿A qué factores, demandados por la industria, tiene como objetivo la gestión ágil satisfacer?**
+Al valor, a la reducción del tiempo de desarrollo, a la agilidad, a la flexibilidad y a la fiabilidad.
+
+**Pregunta 4: ¿Cuáles son las cinco fases del ciclo de desarrollo ágil?**
+Primero el concepto, después la especulación, posteriormente la exploración, pasando a la revisión y finalmente al cierre.
+
+**Pregunta 5: ¿En cual de las fases previas se saca la primera versión al mercado?**
+En la fase de cierre.
