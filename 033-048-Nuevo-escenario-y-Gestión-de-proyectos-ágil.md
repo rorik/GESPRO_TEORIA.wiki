@@ -58,15 +58,15 @@ Las características “ambientales” en las empresas que desarrollan los nuevo
 
 1. **Flexibilidad**: Capacidad para adaptar la forma y el curso del desarrollo a las características del proyecto, y a la evolución de los requisitos.
 
-1. **Control sutil**: Escenario en el que el equipo se autocontrola en un clima de confianza y colaboración, en el que se revisa y mejora constantemente y que no esta basado en el miedo.
+1.  **Control sutil**: Escenario en el que el equipo se autocontrola en un clima de confianza y colaboración, en el que se revisa y mejora constantemente y que no esta basado en el miedo.
 
-1.**Iteración**: Ciclo breve de desarrollo de un proyecto que se realiza repetidas veces con el fin de alcanzar una meta deseada, objetivo o resultado.
+1. **Iteración**: Ciclo breve de desarrollo de un proyecto que se realiza repetidas veces con el fin de alcanzar una meta deseada, objetivo o resultado.
 
-1.**Concepto**: Fase de una iteración en la que se crea la visión del producto y se determina que equipo lo llevara a cabo.
+1. **Concepto**: Fase de una iteración en la que se crea la visión del producto y se determina que equipo lo llevara a cabo.
 
-1.**Especulación**: Fase de una iteración en el que se determinan las limitaciones impuestas por el entorno de negocio(costes,agendas,etc) y se cierra la primera aproximación de lo que se puede construir.
+1. **Especulación**: Fase de una iteración en el que se determinan las limitaciones impuestas por el entorno de negocio(costes,agendas,etc) y se cierra la primera aproximación de lo que se puede construir.
 
-1.**Exploración**: Fase de una iteración en la que se desarrolla un incremento del producto,con las funcionalidades determinadas en la fase de especulación.
+1. **Exploración**: Fase de una iteración en la que se desarrolla un incremento del producto,con las funcionalidades determinadas en la fase de especulación.
 
 ----
 
