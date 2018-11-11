@@ -58,7 +58,7 @@ Las características “ambientales” en las empresas que desarrollan los nuevo
 
 1. **Flexibilidad**: Capacidad para adaptar la forma y el curso del desarrollo a las características del proyecto, y a la evolución de los requisitos.
 
-1. **Termino 6**: Definición 6
+1. **Control sutil**: Escenario en el que el equipo se autocontrola en un clima de confianza y colaboración, en el que se revisa y mejora constantemente y que no esta basado en el miedo
 
 ----
 
