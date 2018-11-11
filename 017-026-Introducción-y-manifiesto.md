@@ -91,8 +91,17 @@ Es la gestión de los diversos cambios que se realizan sobre los elementos de al
 
 # Preguntas de comprensión
 
-**Pregunta 1:**
+**Pregunta 1: ¿Cuáles son las cuatro ventajas de la producción basada en procesos?**
+La capacidad de repetir los resultados siguiendo el mismo proceso, la escalabilidad, la mejora continua y la capacidad de saber que aporta cada proceso al proyecto y saber como hacer las cosas de manera eficiente.
 
-**Pregunta 2:**
+**Pregunta 2: ¿Según el manifiesto Ágil, que es más relevante, la negociación contractual o la negociación con el cliente?**
+La negociación con el cliente.
 
-> Añade 1 a 5 preguntas de texto abierto
+**Pregunta 3: ¿El modelo Scrum Manager se basa en procesos o en agilidad?**
+En ambas haciendo una síntesis de los errores y aciertos de cada uno de los modelos.
+
+**Pregunta 4: Cuando un procedimiento contiene la mayor parte del conocimiento necesario para obtener el resultado, ¿Este es un proceso o una rutina?**
+Un proceso.
+
+**Pregunta 5: ¿Para que entornos está diseñado el Scrum Manager?**
+Para los entornos en los que es más relevante el conocimiento tácito de las personas que el explicito de la tecnología y los procesos.
