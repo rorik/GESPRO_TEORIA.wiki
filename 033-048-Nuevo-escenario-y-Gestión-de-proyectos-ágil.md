@@ -48,10 +48,17 @@ Las características “ambientales” en las empresas que desarrollan los nuevo
 
 # Glosario de términos
 
-1. **Termino 1**: Definición 1
-1. **Termino 2**: Definición 2
+1. **Desarrollo en cascada**: También llamado secuencial o ciclo de vida de un programa es el enfoque metodológico que ordena rigurosamente las etapas del proceso para el desarrollo de software, de tal forma que el inicio de cada etapa debe esperar a la finalización de la etapa anterior.
 
-> De 8 a 15 términos
+1. **Gestión secuencial**: Suelen ser más teóricos que prácticos. Son aquellos en los que no cabe la simultaneidad al realizar las fases/tareas de un proyecto, por lo que se pierde el valor que algunas colaboraciones pueden aportar.
+
+1. **Valor**: Uno de los objetivos de la gestión ágil que se centra en dar el mayor valor posible al producto, basándose en la innovación y la flexibilidad. La permanencia de una empresa depende de su capacidad de innovación, y un producto no es solo valioso por su valor, si no también por su capacidad de adaptación y evolución mediante actualizaciones.
+
+1. **Agilidad**: Capacidad para producir partes completas del producto en periodos breves de tiempo.
+
+1. **Flexibilidad**: Capacidad para adaptar la forma y el curso del desarrollo a las características del proyecto, y a la evolución de los requisitos.
+
+1. **Termino 6**: Definición 6
 
 ----
 
