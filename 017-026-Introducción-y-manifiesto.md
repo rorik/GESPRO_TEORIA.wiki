@@ -85,7 +85,7 @@ Es la gestión de los diversos cambios que se realizan sobre los elementos de al
 
 # Diagrama conceptual
 
-> Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
+![Diagrama conceptual](https://raw.githubusercontent.com/rorik/GESPRO_TEORIA/master/assets/img/diagram-017-026.svg)
 
 ----
 
