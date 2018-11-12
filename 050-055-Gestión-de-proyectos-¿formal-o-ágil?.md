@@ -8,7 +8,11 @@
 
 2. **Carácter predictivo**: La gestión clásica define con detalle cuál es el “producto previsto” y elabora un plan de desarrollo, a partir del cual calcula costes y fechas. Durante la ejecución realiza actividades de seguimiento y vigilancia para evitar desviaciones sobre lo planificado.
 
-3. **Termino 3**: Definicion 3
+3. **Cultura organizativa**: Para la ejecución sistemática y controlada de procesos no resulta especialmente relevante el tipo de cultura de la organización. Sin embargo, para el desarrollo de trabajo basado en el talento de las personas resultan inhibidores los ambientes laborales basados en el control, excesivamente normalizados y jerarquizados.
+
+4. **Entorno de desarrollo**: Los entornos de desarrollo basados en procesos son adecuados para modelos de gestión predictiva. Los entornos de desarrollo basados en las personas son adecuados para modelos de gestión ágil.
+
+5. **Termino**: Definicion
 
 ----
 
