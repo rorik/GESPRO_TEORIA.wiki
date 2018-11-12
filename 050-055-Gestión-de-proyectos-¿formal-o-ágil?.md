@@ -4,7 +4,11 @@
 
 # Glosario de términos
 
-1. **Desarrollo en cascada**: También llamado secuencial o ciclo de vida de un programa es el enfoque metodológico que ordena rigurosamente las etapas del proceso para el desarrollo de software, de tal forma que el inicio de cada etapa debe esperar a la finalización de la etapa anterior.
+1. **Universalidad**: Los proyectos, pese a su diversidad, comparten patrones comunes de ejecución. Las prácticas de gestión se basan en estos patrones comunes y resultan válidas para cualquier tipo de proyecto.
+
+2. **Carácter predictivo**: La gestión clásica define con detalle cuál es el “producto previsto” y elabora un plan de desarrollo, a partir del cual calcula costes y fechas. Durante la ejecución realiza actividades de seguimiento y vigilancia para evitar desviaciones sobre lo planificado.
+
+3. **Termino 3**: Definicion 3
 
 ----
 
