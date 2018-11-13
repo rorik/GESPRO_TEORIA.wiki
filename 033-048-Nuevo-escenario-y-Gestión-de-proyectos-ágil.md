@@ -72,6 +72,8 @@ Las características “ambientales” en las empresas que desarrollan los nuevo
 
 # Diagrama conceptual
 
+[Ver en pantalla completa](https://raw.githubusercontent.com/rorik/GESPRO_TEORIA/master/assets/img/diagram-033-048.svg?sanitize=true)
+
 ![Diagrama conceptual](https://raw.githubusercontent.com/rorik/GESPRO_TEORIA/master/assets/img/diagram-033-048.svg)
 
 ----
