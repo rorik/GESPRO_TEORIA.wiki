@@ -84,6 +84,7 @@ Es la gestión de los diversos cambios que se realizan sobre los elementos de al
 ----
 
 # Diagrama conceptual
+[Ver en pantalla completa](https://raw.githubusercontent.com/rorik/GESPRO_TEORIA/master/assets/img/diagram-017-026.svg?sanitize=true)
 
 ![Diagrama conceptual](https://raw.githubusercontent.com/rorik/GESPRO_TEORIA/master/assets/img/diagram-017-026.svg)
 
