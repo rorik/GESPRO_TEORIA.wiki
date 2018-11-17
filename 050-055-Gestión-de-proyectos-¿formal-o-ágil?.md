@@ -1,6 +1,24 @@
 # Resumen de contenidos
 
-----
+## Gestión de proyectos ¿Formal o ágil?
+
+Los términos empleados para designar a los dos modelos de gestión de proyectos: Por una parte, predictiva, clásica, tradicional, formal, y por otra ágil, adaptable. 
+ 
+La gestión de proyectos predictiva se ha desarrollado sobre las premisas, todos los proyectos mantienen características y comportamientos regulares y el objetivo de la ejecución de un proyecto es lograr el producto previsto en el tiempo planificado, sin desbordar los costes estimados. 
+ 
+Las características de la gestión de proyectos predictiva son: 
+* Validez para cualquier tipo de proyecto, pese a su diversidad, comparten patrones comunes de ejecución.
+* Carácter predictivo, la gestión clásica define cual es el “producto previsto”. 
+ 
+Las dos premisas que cimentan la gestión clásica son cuestionables respecto a la gestión ágil, según este modelo existen nuevas premisas: 
+* No hay una forma única y válida para gestionar cualquier tipo de proyecto. 
+* Hay proyectos que tienen como objetivo valor para el producto, y no funcionalidad, fecha y costes. 
+La gestión adaptable pide al equipo el mayor valor posible para una visión del producto.
+ 
+Las características relevantes del proyecto para decidir el estilo de gestión más adecuado son: prioridad del negocio, estabilidad de los requisitos, rigidez del producto, coste de prototipado, criticidad del sistema y tamaño del sistema. El orden se corresponde con el criterio de relevancia.
+ 
+Las características más relevantes de la organización a la hora de facilitar la elección del modelo de gestión más adecuado son: el nivel profesional, la cultura organizativa y el entorno de desarrollo
+
 
 # Glosario de términos
 
