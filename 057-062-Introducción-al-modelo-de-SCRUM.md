@@ -50,5 +50,5 @@ Fbi Monitoring unit.
 
 # Preguntas de comprensión
 
-**Pregunta 1: **
+**Pregunta 1**:
 Respuesta
