@@ -46,13 +46,11 @@ Fbi Monitoring unit.
 
 1. **Auto-organización**: Definicion
 
-1. **Colaboración**: Definicion
+1. **Colaboración**: Las prácticas y el entorno de trabajo ágiles facilitan la colaboración del equipo. Es necesaria, porque para que funcione la autoorganización como un control eficaz cada miembro del equipo debe colaborar de forma abierta con los demás, según sus capacidades y no según su rol o su puesto.
 
 1. **Product backlog**: Lista de requisitos de usuario que a partir de la visión inicial del producto crece y evoluciona durante el desarrollo.
 
 1. **Sprint backlog**: Lista de los trabajos que debe realizar el equipo durante el sprint para generar el incremento previsto.
-
-1. **Incremento**: Resultado de cada sprint.
 
 1. **Roles**: Todas las personas que intervienen, o tienen relación directa o indirecta con el proyecto, se clasifican en dos grupos: comprometidos e implicados.
 
