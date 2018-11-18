@@ -30,13 +30,15 @@ Los valores que hacen posible a las prácticas de Scrum crear "campos de Scrum" 
 
 # Glosario de términos
 
-1. **Desarrollo incremental**: Definicion
+1. **Desarrollo incremental**: Aquel desarrollo en el que el proyecto se planifica en diversos bloques temporales llamados iteraciones.
 
-1. **Desarrollo evolutivo**: Definicion
+1. **Desarrollo evolutivo**: Enfoque que entrelaza las actividades de especificación, desarrollo y validación. Un sistema inicial se desarrolla rápidamente a partir de especificaciones abstractas. Éste se refina basándose en las peticiones del cliente para producir un sistema que satisfaga sus necesidades.
 
-1. **Auto-organización**: Definicion
+1. **Auto-organización**: Proceso en el que alguna forma global de orden o coordinación surge de las interacciones locales entre los componentes de un sistema inicialmente desordenado.
 
 1. **Colaboración**: Las prácticas y el entorno de trabajo ágiles facilitan la colaboración del equipo. Es necesaria, porque para que funcione la autoorganización como un control eficaz cada miembro del equipo debe colaborar de forma abierta con los demás, según sus capacidades y no según su rol o su puesto.
+
+1. **Reuniones**: Actividad en la que los integrantes de un proyecto pueden planificar, realizar un seguimiento y revisar un sprint.
 
 1. **Product backlog**: Lista de requisitos de usuario que a partir de la visión inicial del producto crece y evoluciona durante el desarrollo.
 
