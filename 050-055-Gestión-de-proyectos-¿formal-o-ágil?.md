@@ -42,6 +42,9 @@ Las características más relevantes de la organización a la hora de facilitar 
 
 # Diagrama conceptual
 
+[Ver en pantalla completa](https://raw.githubusercontent.com/rorik/GESPRO_TEORIA/master/assets/img/diagram-050-055.svg?sanitize=true)
+
+![Diagrama conceptual](https://raw.githubusercontent.com/rorik/GESPRO_TEORIA/master/assets/img/diagram-050-055.svg)
 ----
 
 # Preguntas de comprensión
