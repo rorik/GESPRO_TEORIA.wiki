@@ -30,7 +30,13 @@ Las características más relevantes de la organización a la hora de facilitar 
 
 4. **Entorno de desarrollo**: Los entornos de desarrollo basados en procesos son adecuados para modelos de gestión predictiva. Los entornos de desarrollo basados en las personas son adecuados para modelos de gestión ágil.
 
-5. **Termino**: Definicion
+5. **Coste**: Cantidad de dinero que una empresa dedica a la creación o producción de bienes o servicios
+
+6.**Beneficio**:Resultado positivo de una actividad económica una vez restado todos los gastos derivados de la misma.
+
+7.**Prototipado**: Acción de crear un modelo(representación,demostración o simulación),fácilmente ampliable y modificable de un sistema planificado.
+
+8.**Análisis de criticidad**: evaluación estructurada de las características del producto para determinar la severidad del impacto de un fallo del sistema, de su degradación o de su no cumplimiento con los requisitos o los objetivos del sistema.
 
 ----
 
