@@ -30,7 +30,7 @@ Las características más relevantes de la organización a la hora de facilitar 
 
 4. **Entorno de desarrollo**: Los entornos de desarrollo basados en procesos son adecuados para modelos de gestión predictiva. Los entornos de desarrollo basados en las personas son adecuados para modelos de gestión ágil.
 
-5. **Coste**: Cantidad de dinero que una empresa dedica a la creación o producción de bienes o servicios
+5. **Coste**: Cantidad de dinero que una empresa dedica a la creación o producción de bienes o servicios.
 
 6. **Beneficio**:Resultado positivo de una actividad económica una vez restado todos los gastos derivados de la misma.
 
