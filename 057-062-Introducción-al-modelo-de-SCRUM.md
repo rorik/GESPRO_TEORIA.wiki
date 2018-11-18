@@ -50,6 +50,9 @@ Los valores que hacen posible a las prácticas de Scrum crear "campos de Scrum" 
 
 # Diagrama conceptual
 
+[Ver en pantalla completa](https://raw.githubusercontent.com/rorik/GESPRO_TEORIA/master/assets/img/diagram-057-062.svg?sanitize=true)
+
+![Diagrama conceptual](https://raw.githubusercontent.com/rorik/GESPRO_TEORIA/master/assets/img/diagram-057-062.svg)
 ----
 
 # Preguntas de comprensión
