@@ -64,5 +64,4 @@ La revisión de las iteraciones, el desarrollo incremental, el desarrollo evolut
 Elementos, roles y reunuiones.
 
 **Pregunta 3: ¿Qué valores hacen posible a las prácticas de Scrum crear "campos de Scrum"?**
-
 La autonomía (empowerment) del equipo, el respeto en el equipo, la responsabilidad y auto-disciplina, el foco en la tarea y la información, transparencia y visibilidad.
