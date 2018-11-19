@@ -51,7 +51,9 @@ Las características más relevantes de la organización a la hora de facilitar 
 
 **Pregunta 1: ¿Cuáles son las cuatro principales características de la gestión predictiva?**
 El gestionar la ejecución para cumplir la estimación inicial, el trabajo desarrollado en fases, la división del trabajo y el desarrollo basado en procesos.
+
 **Pregunta 2: ¿Cuáles son las dos principales características de la gestión de proyectos predictiva?**
 La validez y el carácter predictivo.
-**Pregunta 3: *Que nuevas premisas propone el modelo de gestión ágil** 
+
+**Pregunta 3:,¿Que nuevas premisas propone el modelo de gestión ágil** 
 La gestión ágil plantea que no hay una forma única y válida para gestionar cualquier tipo de proyecto y que hay proyectos que tienen como objetivo valor para el producto, y no funcionalidad, fecha y costes.
