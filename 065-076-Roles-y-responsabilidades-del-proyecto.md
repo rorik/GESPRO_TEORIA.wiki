@@ -18,6 +18,6 @@
 
 # Preguntas de comprensión
 
-**Pregunta 1: ¿Cuáles son las practicas empleadas por Scrum para mantener un control ágil?**
+**Pregunta 1: Pregunta**
 
 Respuesta.
