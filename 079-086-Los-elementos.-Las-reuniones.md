@@ -1,6 +1,38 @@
 # Resumen de contenidos
 
-----
+## Scrum: Las reuniones
+
+La gestión y evolución de un proyecto con Scrum se determina en tres reuniones: 
+
+* Planificación del sprint. 
+* Seguimiento del sprint. 
+* Revisión del sprint. 
+ 
+#### Planificación del sprint 
+
+En esta reunión se toman como base las prioridades y necesidades de negocio del cliente.
+Consta de dos partes: 
+  * En la primera se decide qué elementos de la pila de producto se van a desarrollar
+  * En la segunda se desglosan éstos para determinar las tareas necesarias, estimar el esfuerzo y asignarlas al personal
+En general es una reunion que tiene una duración máima de 1 día dónde se determinan ciertas funcionalidades
+las cuales se desglosan en tareas, cada tarea se estima y se asigna a un integrante del equipo para llevarla a cabo,
+el resultado es la pila del sprint
+ 
+#### Seguimiento del sprint 
+
+Es una breve reunión diaria, de duración máxima 15 minutos, en la que cada miembro del equipo dice las tareas en las que está trabajando, si se ha encontrado o prevé encontrarse algún problema  y actualiza sobre la pila las que ya ha finalizado, o el tiempo que les queda para acabar alguna tarea.
+Se recomienda hacer la reunión de pie y emplear un formato de pila de tareas junto con el gráfico de avance del sprint. En la reunión
+está presente todo el equipo.
+
+#### Revisión del sprint 
+
+Reunión realizada al final del sprint cuya duración máxima es de 4 horas, el equipo presenta
+el incremento construido en el sprint.
+Los objetivos son:
+  * Dar información al propietario.
+  * Obtener feedback para evolucionar y dar más valor a la pila del producto.
+  * Ofrecer información de la tecnología usada a otros ingenieros o programadores.
+  * Scrum manager obtiene información sobre buenas prácticas y problemas del sprint.
 
 # Glosario de términos
 
