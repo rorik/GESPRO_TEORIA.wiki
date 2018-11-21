@@ -1,6 +1,36 @@
 # Resumen de contenidos
 
-----
+## Roles y responsabilidades de proyecto 
+
+Las responsabilidades del funcionamiento de Scrum Management en la organización se clasifican en tres niveles y son las siguientes: 
+1. De management
+   * Equilibrio sistémico de la organización
+   * Coherencia del modelo
+   * Medios y formación 
+1. De procesos 
+   * Configuración de Scrum 
+   * Mejora continua 
+   * Garantía de funcionamiento de Scrum en cada proyecto 
+1. De producción 
+   * Producto 
+   * Auto-organización
+   * Tecnología ágil 
+
+Las responsabilidades son las directamente implicadas en el desarrollo del producto. También se asignan roles fijos directamente implicados con el proyecto: 
+* Responsabilidad de funcionamiento de Scrum
+* Responsabilidad de gestión del producto
+* Responsabilidad de auto-organización y uso de prácticas y tecnologías ágiles
+
+También pertenece a las responsabilidades la garantía de ejecución y funcionamiento correcto de las prácticas Scrum en cada proyecto. 
+
+En cuanto a los roles, tenemos 2 muy marcados:
+
+El rol de propietario del producto toma las decisiones del cliente. Para ello necesita, conocer el entorno de negocio del cliente, sus necesidades y el objetivo, tener atribuciones para tomar las decisiones necesarias, conocer Scrum para desarrollar la pila del producto y presentar y planificar en la reunión cada sprint, recibir y analizar la información del negocio, conocer y haber trabajado con el mismo equipo (recomendación).
+
+El rol del equipo tiene que tener un espíritu de colaboración y un propósito común, conseguir el mayor valor posible para la visión del cliente. En el equipo, todos conocen y comprenden la visión del propietario, aportan y colaboran con el propietario, comparten el objetivo de cada sprint, participan todos en las decisiones, se respetan las opiniones y aportaciones y todos conocen Scrum.
+
+Existe un líder que asume responsabilidades de garantía de funcionamiento, este es el Team Leader.
+
 
 # Glosario de términos
 
