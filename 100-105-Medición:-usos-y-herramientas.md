@@ -1,6 +1,25 @@
 # Resumen de contenidos
 
-----
+### Medición: Usos y herramientas
+
+El gráfico de producto o burn-up, es una herramienta de planificación y seguimiento que muestra en un vistazo el plan general de desarrollo del producto.  Se confecciona con la estimación del esfuerzo prevista en la pila del producto y con la velocidad del equipo
+A partir de esta velocidad del equipo y las estimaciones de trabajo previstas en la pila del producto, representa las fechas o sprints en los que previsiblemente se irán terminando las diferentes versiones. 
+
+El gráfico de avance o burn-down es una herramienta ágil que monitoriza el ritmo de trabajo (normalmente de un sprint). La estrategia ágil se basa en:
+* Medir el esfuerzo que falta
+* Seguimiento muy cercano (diario)
+
+En el eje vertical de un diagrama cartesiano representa el trabajo pendiente a lo largo del tiempo del sprint (eje horizontal).  
+Las desviaciones sobre, o bajo la línea diagonal que representaría el avance ideal del sprint alertan de forma temprana de desviaciones sobre el ritmo de desarrollo previsto. 
+
+La estimación de póker es una práctica ágil para reducir las dificultades habituales en las reuniones de trabajo para planificación por juicio de expertos. 
+En ella los participantes emplean un juego de cartas para concretar las unidades de esfuerzo que estiman para cada tarea, respetando 
+* No definir tareas demasiado grandes
+* No definir tareas cuya duración resulte inferior a medio día ideal de trabajo
+* Usar la misma unidad de medida en todos los gráficos
+
+Una de las variantes más importantes es la Sucesión de Fibonacci
+
 
 # Glosario de términos
 
