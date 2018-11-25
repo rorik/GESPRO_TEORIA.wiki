@@ -40,9 +40,16 @@ Existe un líder que asume responsabilidades de garantía de funcionamiento, est
 
 1. **Scrum Manager**: Responsable del funcionamiento de Scrum en el proyecto. Se encarga de asesorar, revisar, moderar, gestionar el tiempo...
 
+1. **Scrum Master**:Figura que lidera los equipos en la gestión ágil de proyectos y tiene como misión que los equipos de trabajo alcancen sus objetivos hasta llegar a la fase de "sprint final".
+
 1. **Auto-organizacion**: Un equipo auto-organizado es aquel responsable de gestionar sus propios esfuerzos en vez de estar gestionados o dirigidos por otros.
 
-1. ****: Definición.
+1. **Pila del producto**: Inventario de funcionalidades, mejoras, tecnología y corrección de errores que deben incorporarse al producto a través de las sucesivas iteraciones de desarrollo.
+
+1. **Pila del Sprint**: Lista que descompone las funcionalidades de la pila del producto en las tareas necesarias para construir un incremento, una parte completa y operativa del producto.
+
+1. **Incremento**: Parte del producto producida en un sprint, y esta completamente terminada y operativa, en condiciones de ser entregada al cliente final.
+
 
 ----
 
