@@ -63,6 +63,12 @@ Existe un líder que asume responsabilidades de garantía de funcionamiento, est
 
 # Preguntas de comprensión
 
-**Pregunta 1: Pregunta**
+**Pregunta 1: ¿En qué niveles se clasifican las responsabilidades del funcionamiento de Scrum Manager?**
 
-Respuesta.
+De procesos, de producción y de management.
+**Pregunta 2: ¿Y que roles fijos se asignan, que estén directamente implicados con el proyecto?**
+
+Responsabilidad de funcionamiento de Scrum, responsabilidad de gestión del producto y responsabilidad de auto-organización y uso de prácticas y tecnologías ágiles.
+**Pregunta 3: ¿Como se llama el rol que toma las del cliente?**
+
+Es el rol del propietario.
