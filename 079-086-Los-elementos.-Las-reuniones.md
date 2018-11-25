@@ -44,7 +44,11 @@ Los objetivos son:
 
 1. **Revisión del sprint**: Reunión que se realiza al final del sprint en la cual el equipo presenta el incremento construido al propietario del producto, clientes, usuarios... Tiene un máximo de duración de 4 horas
 
-1. **Termino**: Definición.
+1. **Precondición**: Condiciones que han de satisfacerse justo antes del comienzo de las reuniones.
+
+1. **Resultados**: Solución obtenida al final de la reunión.
+
+1. **Retrospectiva**: Análisis que realiza el equipo sobre como ha sido su manera de trabajar durante la iteración, según si están cumpliendo sus objetivos con los que se comprometieron al inicio de la iteración o no.
 
 ----
 
