@@ -62,6 +62,14 @@ Los objetivos son:
 
 # Preguntas de comprensión
 
-**Pregunta 1: Pregunta**
+**Pregunta 1: ¿Cuáles son los tres tipos de reuniones que determinan la evolución de un proyecto con Scrum?**
 
-Respuesta.
+Las de planificación del sprint, las de seguimiento del sprint y las de revisión del sprint.
+
+**Pregunta 2: ¿En que se diferencia la primera reunión de planificación del resto?**
+
+En la primera se deciden los elementos de la pila de producto se van a desarrollar y en las posteriores se definen mejor estos, estimando el esfuerzo, desglosándolas y asignándolas.
+
+**Pregunta 3: ¿Qué reuniones se recomiendan hacer de pie?**
+
+Las reuniones de seguimiento, que durarán aproximadamente de 15 minutos.
