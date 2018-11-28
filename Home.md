@@ -8,7 +8,7 @@ Somos el equipo de trabajo E de la Universidad de Burgos del Grado de Ingenierí
 * Jose Antonio Cerrata - [@jcc1002](https://github.com/jcc1002)
 * Eloy Tomé Calix - [@etc1001](https://github.com/etc1001)
 * Willow Maui García Moreno - [@wgm1001](https://github.com/wgm1001)
-* Diego Gonzalez Román - [@gikoneee](https://github.com/gikoneee)
+* Diego Gonzalez Román - [@dgr1003](https://github.com/dgr1003)
 * Rodrigo Díaz - [@rorik](https://github.com/rorik)
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
