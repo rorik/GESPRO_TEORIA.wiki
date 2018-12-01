@@ -23,7 +23,13 @@ Una de las variantes más importantes es la Sucesión de Fibonacci
 
 # Glosario de términos
 
-1. **Termino**: Definición.
+1.  **Gráfico de producto**: Tambien conocido como gráfico burn-up, es una herramienta que muestra en un vistazo el plan general de desarrollo del producto.
+
+1. **Gráfico de avance**: También denominado como gráfico burn-down, es una herramienta ágil que monitoriza el ritmo de trabajo, que normalmente sea de un sprint.
+
+1. **Monitorear**: control del desarrollo de una acción o suceso en el sprint.
+
+1. **Estimación de póker**: Práctica ágil para reducir las dificultades habituales en las reuniones de trabajo para planificación por juicio de expertos.
 
 ----
 
