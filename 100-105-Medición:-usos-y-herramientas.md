@@ -43,6 +43,14 @@ Una de las variantes más importantes es la Sucesión de Fibonacci
 
 # Preguntas de comprensión
 
-**Pregunta 1: Pregunta**
+**Pregunta 1: ¿Para qué sirve el gráfico burn-down?**
 
-Respuesta.
+Se una herramienta ágil que monitoriza el ritmo de trabajo midiendo el esfuerzo que falta y realizando un seguimiento cercano.
+
+**Pregunta 2: ¿ Qué tres requisitos han de tenerse en cuanta a la hora de hacer una estimación de póker?**
+
+No definir tareas demasiado grandes, no definir tareas cuya duración resulte inferior a medio día ideal de trabajo y usar la misma unidad de medida en todos los gráficos
+
+**Pregunta 3: ¿Cual es la principal diferencia entre un gráfico burn-up y un gráfico burn-down?**
+
+El burn-up sirve para ver el avance del desarrollo del producto y el burn-down para ver el ritmo de trabajo.
